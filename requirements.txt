@@ -1,0 +1,8 @@
+pytest==9.1.1
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+pyarrow==24.0.0
+joblib==1.5.3
+scikit-learn==1.8.0
+requests==2.34.2

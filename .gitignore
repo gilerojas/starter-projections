@@ -1,0 +1,13 @@
+/.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.parquet
+*.pkl
+*.joblib
+/warehouse/
+/data/
+**/.cache/
+**/outputs/
+**/models/
